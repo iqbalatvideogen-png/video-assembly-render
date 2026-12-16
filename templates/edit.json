@@ -1,0 +1,20 @@
+{
+  "name": "VIDEO-SLUG",
+  "fps": 30,
+  "aspects": ["16:9", "9:16"],
+  "out_dir": "out",
+  "clips": [
+    {"id": "S01", "src": {"16:9": "scenes/S01/out/S01-16x9.mp4", "9:16": "scenes/S01/out/S01-9x16.mp4"}, "in": 0.0, "out": null},
+    {"id": "S02", "src": {"16:9": "scenes/S02/out/S02-16x9.mp4", "9:16": "scenes/S02/out/S02-9x16.mp4"}, "in": 0.0, "out": null},
+    {"id": "S03", "src": {"16:9": "scenes/S03/out/S03-16x9.mp4", "9:16": "scenes/S03/out/S03-9x16.mp4"}, "in": 0.0, "out": null,
+     "transition": {"type": "fade", "duration": 0.5}},
+    {"id": "S04", "src": "scenes/S04/out/S04-16x9.mp4", "fit": "blur", "in": 0.0, "out": null}
+  ],
+  "narration": {"file": "voice/voice.wav", "offset": 0.0, "gain_db": 0},
+  "music": {"file": "audio/music.wav", "gain_db": -16, "duck_db": -9, "loop": true, "fade_in": 0.8, "fade_out": 2.0},
+  "sfx": [
+    {"file": "audio/sfx/whoosh.wav", "t": 4.2, "gain_db": -12}
+  ],
+  "captions": {"words": "voice/words.json", "mode": "burn", "offset": 0.0, "max_lines": 2, "font": "DejaVu Sans"},
+  "loudness": {"lufs": -14, "true_peak": -1.5}
+}
